@@ -1,0 +1,355 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca Nivora - Centro de recursos educativos con más de 5000 volúmenes, tecnología moderna y espacios de estudio diseñados para el aprendizaje.">
+    <meta name="keywords" content="biblioteca, recursos educativos, libros, sala de lectura, estudio">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Biblioteca - Nivora">
+    <meta property="og:description" content="Centro de recursos educativos con más de 5000 volúmenes y tecnología moderna.">
+    
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="icon" href="./Img/image_logo_v2.png" type="image/png">
+    <link rel="preload" href="css/color.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/tipografia.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/layout.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/componentes.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/biblioteca.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/dark-mode.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/utilidades.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/responsive.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    
+    <noscript>
+        <link rel="stylesheet" href="css/color.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/tipografia.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/scroll-effects.css">
+    <link rel="stylesheet" href="css/biblioteca.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+        <link rel="stylesheet" href="css/utilidades.css">
+        <link rel="stylesheet" href="css/responsive.css">
+    </noscript>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+          crossorigin="anonymous">
+
+    <title>Biblioteca - Nivora</title>
+</head>
+<body>
+
+    <!-- Header renderizado dinamicamente -->
+    <div id="header-container"></div>
+
+    <main class="main main--biblioteca">
+        <section class="hero hero--library">
+            <div class="hero__particles">
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+                <span class="particle"></span>
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title">Biblioteca Nivora</h1>
+                <p class="hero__subtitle">Centro de Recursos Educativos y Conocimiento</p>
+                <p class="hero__description">Más de 5,000 volúmenes, tecnología moderna y espacios diseñados para el aprendizaje</p>
+            </div>
+        </section>
+
+        <!-- Estadísticas de la biblioteca -->
+        <section class="library-stats">
+            <div class="library-stats__grid">
+                <div class="stat-card reveal">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 class="stat-card__number">5,000+</h3>
+                    <p class="stat-card__label">Libros Disponibles</p>
+                </div>
+                <div class="stat-card reveal reveal-delay-1">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-card__number">500+</h3>
+                    <p class="stat-card__label">Usuarios Activos</p>
+                </div>
+                <div class="stat-card reveal reveal-delay-2">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3 class="stat-card__number">24/7</h3>
+                    <p class="stat-card__label">Acceso Virtual</p>
+                </div>
+                <div class="stat-card reveal reveal-delay-3">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="stat-card__number">10+</h3>
+                    <p class="stat-card__label">Bases de Datos</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources reveal">
+            <h2 class="resources__title">Recursos Disponibles</h2>
+            <div class="resources__grid">
+                <div class="resource-card">
+                    <div class="resource-card__icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 class="resource-card__title">Colección Física</h3>
+                    <p class="resource-card__description">Libros organizados por niveles educativos, géneros literarios y áreas de conocimiento</p>
+                    <ul class="resource-card__features">
+                        <li><i class="fas fa-check-circle"></i> Literatura clásica y contemporánea</li>
+                        <li><i class="fas fa-check-circle"></i> Textos académicos y científicos</li>
+                        <li><i class="fas fa-check-circle"></i> Enciclopedias y diccionarios</li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-card__icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="resource-card__title">Biblioteca Virtual</h3>
+                    <p class="resource-card__description">Acceso 24/7 a recursos digitales desde cualquier dispositivo</p>
+                    <ul class="resource-card__features">
+                        <li><i class="fas fa-check-circle"></i> E-books y audiolibros</li>
+                        <li><i class="fas fa-check-circle"></i> Revistas digitales especializadas</li>
+                        <li><i class="fas fa-check-circle"></i> Plataformas interactivas</li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-card__icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="resource-card__title">Bases de Datos</h3>
+                    <p class="resource-card__description">Acceso a recursos académicos de investigación</p>
+                    <ul class="resource-card__features">
+                        <li><i class="fas fa-check-circle"></i> Artículos científicos</li>
+                        <li><i class="fas fa-check-circle"></i> Publicaciones académicas</li>
+                        <li><i class="fas fa-check-circle"></i> Recursos multimedia educativos</li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-card__icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="resource-card__title">Material Especializado</h3>
+                    <p class="resource-card__description">Recursos específicos para cada área del conocimiento</p>
+                    <ul class="resource-card__features">
+                        <li><i class="fas fa-check-circle"></i> Material didáctico</li>
+                        <li><i class="fas fa-check-circle"></i> Mapas y atlas</li>
+                        <li><i class="fas fa-check-circle"></i> Material audiovisual</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="activities reveal">
+            <h2 class="activities__title">Actividades y Programas</h2>
+            <div class="activities__grid">
+                <div class="activity-card">
+                    <div class="activity-card__icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3 class="activity-card__title">Club de Lectura</h3>
+                    <p class="activity-card__description">Reuniones semanales donde compartimos y discutimos libros seleccionados. Desarrollamos pensamiento crítico y habilidades de comunicación.</p>
+                    <span class="activity-card__schedule"><i class="fas fa-clock"></i> Viernes 3:00 PM</span>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-card__icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3 class="activity-card__title">Taller de Escritura Creativa</h3>
+                    <p class="activity-card__description">Estimulamos la creatividad literaria mediante concursos de cuentos, poesía y narrativa. Premiamos las mejores obras.</p>
+                    <span class="activity-card__schedule"><i class="fas fa-clock"></i> Miércoles 4:00 PM</span>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-card__icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 class="activity-card__title">Asesoría de Investigación</h3>
+                    <p class="activity-card__description">Apoyo personalizado para trabajos escolares, proyectos de investigación y metodología de estudio efectiva.</p>
+                    <span class="activity-card__schedule"><i class="fas fa-clock"></i> Lunes a Viernes</span>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-card__icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <h3 class="activity-card__title">Cuenta Cuentos</h3>
+                    <p class="activity-card__description">Sesiones de narración oral para niveles inicial y primaria, fomentando el amor por la lectura desde temprana edad.</p>
+                    <span class="activity-card__schedule"><i class="fas fa-clock"></i> Jueves 2:00 PM</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="library-services reveal">
+            <h2 class="library-services__title">Servicios Especializados</h2>
+            <div class="library-services__grid">
+                <div class="service-item">
+                    <div class="service-item__icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="service-item__title">Préstamo a Domicilio</h3>
+                    <p class="service-item__description">Sistema de préstamo hasta por 15 días con opción de renovación</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-item__title">Salas de Estudio</h3>
+                    <p class="service-item__description">Espacios individuales y grupales con ambiente tranquilo</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item__icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 class="service-item__title">Zona Tecnológica</h3>
+                    <p class="service-item__description">Computadoras con internet de alta velocidad y software educativo</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-item__icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3 class="service-item__title">Centro de Impresión</h3>
+                    <p class="service-item__description">Servicio de impresiones, escaneo y fotocopias a precios accesibles</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="library-recommendations reveal">
+            <h2 class="library-recommendations__title">Lecturas Recomendadas del Mes</h2>
+            <div class="library-recommendations__grid">
+                <div class="recommendation-card">
+                    <div class="recommendation-card__cover">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="recommendation-card__content">
+                        <h3 class="recommendation-card__title">"Cien años de soledad"</h3>
+                        <p class="recommendation-card__author"><i class="fas fa-user"></i> Gabriel García Márquez</p>
+                        <p class="recommendation-card__genre"><i class="fas fa-tag"></i> Realismo Mágico</p>
+                        <p class="recommendation-card__description">Obra maestra de la literatura latinoamericana que narra la historia de la familia Buendía.</p>
+                    </div>
+                </div>
+                <div class="recommendation-card">
+                    <div class="recommendation-card__cover">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="recommendation-card__content">
+                        <h3 class="recommendation-card__title">"El mundo y sus demonios"</h3>
+                        <p class="recommendation-card__author"><i class="fas fa-user"></i> Carl Sagan</p>
+                        <p class="recommendation-card__genre"><i class="fas fa-tag"></i> Ciencia</p>
+                        <p class="recommendation-card__description">Defensa del pensamiento científico y crítico en la era moderna.</p>
+                    </div>
+                </div>
+                <div class="recommendation-card">
+                    <div class="recommendation-card__cover">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="recommendation-card__content">
+                        <h3 class="recommendation-card__title">"Hábitos atómicos"</h3>
+                        <p class="recommendation-card__author"><i class="fas fa-user"></i> James Clear</p>
+                        <p class="recommendation-card__genre"><i class="fas fa-tag"></i> Desarrollo Personal</p>
+                        <p class="recommendation-card__description">Estrategias prácticas para crear buenos hábitos y eliminar los malos.</p>
+                    </div>
+                </div>
+                <div class="recommendation-card">
+                    <div class="recommendation-card__cover">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="recommendation-card__content">
+                        <h3 class="recommendation-card__title">"Sapiens"</h3>
+                        <p class="recommendation-card__author"><i class="fas fa-user"></i> Yuval Noah Harari</p>
+                        <p class="recommendation-card__genre"><i class="fas fa-tag"></i> Historia</p>
+                        <p class="recommendation-card__description">Breve historia de la humanidad desde la Edad de Piedra hasta el presente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="library-info reveal">
+            <div class="library-info__container">
+                <div class="library-info__content">
+                    <h2 class="library-info__title"><i class="fas fa-map-marker-alt"></i> Ubicación y Horarios</h2>
+                    <div class="library-info__details">
+                        <p class="library-info__text">
+                            <i class="fas fa-building"></i> 
+                            <strong>Ubicación:</strong> Segundo piso del Pabellón C
+                        </p>
+                        <p class="library-info__text">
+                            <i class="fas fa-clock"></i> 
+                            <strong>Horario:</strong> Lunes a Viernes de 8:00 AM a 6:00 PM
+                        </p>
+                        <p class="library-info__text">
+                            <i class="fas fa-phone"></i> 
+                            <strong>Teléfono:</strong> (01) 234-5678 Ext. 120
+                        </p>
+                        <p class="library-info__text">
+                            <i class="fas fa-envelope"></i> 
+                            <strong>Email:</strong> biblioteca@nivora.edu.pe
+                        </p>
+                    </div>
+                </div>
+                <div class="library-info__image-container">
+                    <img src="./Img/biblioteca_carrusel.jpeg" alt="Biblioteca Nivora" class="library-info__image">
+                </div>
+            </div>
+        </section>
+
+        <section class="library-rules reveal">
+            <h2 class="library-rules__title">Normas de Convivencia</h2>
+            <div class="library-rules__grid">
+                <div class="rule-card">
+                    <div class="rule-card__icon">
+                        <i class="fas fa-volume-mute"></i>
+                    </div>
+                    <h3 class="rule-card__title">Silencio</h3>
+                    <p class="rule-card__description">Mantener un ambiente tranquilo y respetuoso para la concentración de todos</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-card__icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="rule-card__title">Cuidado</h3>
+                    <p class="rule-card__description">Preservar los libros, mobiliario y equipos en buen estado</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-card__icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3 class="rule-card__title">Prohibiciones</h3>
+                    <p class="rule-card__description">No consumir alimentos ni bebidas dentro de la biblioteca</p>
+                </div>
+                <div class="rule-card">
+                    <div class="rule-card__icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="rule-card__title">Puntualidad</h3>
+                    <p class="rule-card__description">Respetar las fechas de devolución de los materiales prestados</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer renderizado dinamicamente -->
+    <div id="footer-container"></div>
+    <!-- Scripts -->
+    <script src="./js/components.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/scroll-effects.js"></script>
+    <script src="./js/video.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+:root {
+    /* Colores principales */
+    --primary-color: #462CED;
+    --primary-dark: #3620c4;
+    --primary-light: #6b54f0;
+    --secondary-color: #D0F664;
+    --secondary-dark: #bde44e;
+    
+    /* Colores de texto */
+    --dark-text: #111827;
+    --gray-text: #6B7280;
+    --light-text: #FFFFFF;
+    
+    /* Fondos */
+    --gray-bg: #F9FAFB;
+    --gray-bg-light: #FFFFFF;
+    --gray-bg-dark: #F3F4F6;
+    
+    /* Variables para modo claro/oscuro */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F9FAFB;
+    --text-primary: #111827;
+    --text-secondary: #6B7280;
+    --border: #e0e4e9;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    
+    /* Bordes y dividers */
+    --border-color: #e0e4e9;
+    --border-light: #f0f1f3;
+    
+    /* Estados */
+    --error-color: #DC2626;
+    --success-color: #10B981;
+    --warning-color: #F59E0B;
+    --info-color: #3B82F6;
+    
+    /* Sombras */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    
+    /* Gradientes */
+    --gradient-primary: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    --gradient-secondary: linear-gradient(135deg, var(--secondary-color) 0%, #bde44e 100%);
+    --gradient-dark: linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 100%);
+    
+    /* Transiciones */
+    --transition-fast: 150ms ease;
+    --transition-base: 300ms ease;
+    --transition-slow: 500ms ease;
+}
+
+/* Modo Oscuro con colores vibrantes */
+[data-theme="dark"] {
+    /* Fondos con tonos azul oscuro y morado */
+    --bg-primary: #1a1625;
+    --bg-secondary: #0f0e1a;
+    --bg-tertiary: #252035;
+    --text-primary: #e8e6f0;
+    --text-secondary: #a8a4b8;
+    --border: #38344a;
+    --shadow-color: rgba(0, 0, 0, 0.4);
+    
+    /* Colores principales más vibrantes en dark mode */
+    --primary-color: #6b54f0;
+    --primary-dark: #5742d4;
+    --primary-light: #8570f5;
+    --secondary-color: #b8e540;
+    --secondary-dark: #a3d02e;
+    
+    /* Ajustes de colores */
+    --dark-text: #e8e6f0;
+    --gray-text: #a8a4b8;
+    --light-text: #1a1625;
+    --gray-bg: #252035;
+    --gray-bg-light: #1a1625;
+    --gray-bg-dark: #0f0e1a;
+    --border-color: #38344a;
+    --border-light: #45415b;
+    
+    /* Colores de acento para cards */
+    --accent-purple: #2d2840;
+    --accent-blue: #1e2d3d;
+    --accent-green: #1a2e1a;
+}
+
+/* Clases de utilidad de colores */
+.bg-primary { background-color: var(--primary-color); }
+.text-primary { color: var(--primary-color); }
+.bg-secondary { background-color: var(--secondary-color); }
+.text-secondary { color: var(--secondary-color); }
+.bg-gradient-primary { background: var(--gradient-primary); }
+.bg-gradient-secondary { background: var(--gradient-secondary); }

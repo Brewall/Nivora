@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Libro de Reclamaciones Nivora - Presenta tu queja o reclamo de manera segura. Atendemos todas tus solicitudes con responsabilidad.">
+    <meta name="keywords" content="libro de reclamaciones, quejas, reclamos, atención al cliente">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Libro de Reclamaciones - Nivora">
+    <meta property="og:description" content="Presenta tu queja o reclamo de manera segura y responsable.">
+    
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="icon" href="./Img/image_logo_v2.png" type="image/png">
+    <link rel="preload" href="css/color.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/tipografia.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/layout.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/componentes.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/dark-mode.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/utilidades.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/responsive.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/formulario.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    
+    <noscript>
+        <link rel="stylesheet" href="css/color.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/tipografia.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/scroll-effects.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+        <link rel="stylesheet" href="css/utilidades.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/formulario.css">
+    </noscript>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+          crossorigin="anonymous">
+
+    <title>Libro de Reclamaciones - Nivora</title>
+</head>
+<body>
+
+    <!-- Header renderizado dinamicamente -->
+    <div id="header-container"></div>
+
+    <main class="main main--reclamos">
+        <section class="reclamos-hero">
+            <h1 class="reclamos-hero__title">Libro de Reclamaciones</h1>
+            <p class="reclamos-hero__subtitle">Su opinión es importante para nosotros</p>
+        </section>
+
+        <div class="reclamos-container">
+            <div class="reclamos-info">
+                <h2 class="reclamos-info__title">Proceso de atención</h2>
+                <ul class="reclamos-info__list">
+                    <li class="reclamos-info__item">
+                        <span class="reclamos-info__icon"><i class="fas fa-edit"></i></span>
+                        <p class="reclamos-info__text">Complete el formulario con sus datos</p>
+                    </li>
+                    <li class="reclamos-info__item">
+                        <span class="reclamos-info__icon"><i class="fas fa-clock"></i></span>
+                        <p class="reclamos-info__text">Atenderemos su reclamo en un plazo máximo de 15 días</p>
+                    </li>
+                    <li class="reclamos-info__item">
+                        <span class="reclamos-info__icon"><i class="fas fa-envelope"></i></span>
+                        <p class="reclamos-info__text">Recibirá una respuesta por correo electrónico</p>
+                    </li>
+                </ul>
+            </div>
+
+            <form class="form form--reclamos" action="#" method="post">
+                <h2 class="form__title">Formulario de Reclamo</h2>
+                
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Datos</legend>
+                    
+                    <div class="form__group">
+                        <label for="nombre" class="form__label">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="dni" class="form__label">DNI:</label>
+                        <input type="text" id="dni" name="dni" required class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="correo" class="form__label">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" class="form__input" 
+                            aria-describedby="correo-error" aria-invalid="false">
+                        <span id="correo-error" class="error-message" aria-live="polite"></span>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Detalle</legend>
+                    
+                    <div class="form__group">
+                        <label for="tipo" class="form__label">Tipo:</label>
+                        <select id="tipo" name="tipo" required class="form__select">
+                            <option value="queja">Queja</option>
+                            <option value="reclamo">Reclamo</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="descripcion" class="form__label">Descripción:</label>
+                        <textarea id="descripcion" name="descripcion" rows="5" required class="form__textarea"></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="form__footer">
+                    <button type="submit" class="form__button button button--primary">Enviar Reclamo</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer renderizado dinamicamente -->
+    <div id="footer-container"></div>
+    <!-- Scripts -->
+    <script src="./js/components.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/scroll-effects.js"></script>
+    <script src="./js/formularios.js" type="module"></script>
+</body>
+</html>

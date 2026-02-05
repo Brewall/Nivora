@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto Nivora - Comunícate con nosotros para matrículas, consultas e información sobre programas educativos. Estamos para ayudarte.">
+    <meta name="keywords" content="contacto nivora, matrícula, admisión, informes, consultas">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto - Nivora">
+    <meta property="og:description" content="Comunícate con nosotros para matrículas y consultas.">
+    
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="icon" href="./Img/image_logo_v2.png" type="image/png">
+    
+    <link rel="preload" href="css/color.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/tipografia.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/layout.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/componentes.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/dark-mode.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/utilidades.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/responsive.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/formulario.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    
+    <noscript>
+        <link rel="stylesheet" href="css/color.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/tipografia.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/scroll-effects.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+        <link rel="stylesheet" href="css/utilidades.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/formulario.css">
+    </noscript>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+          crossorigin="anonymous" 
+          referrerpolicy="no-referrer">
+
+    <title>Contacto - Nivora</title>
+</head>
+<body>
+
+    <!-- Header renderizado dinamicamente -->
+    <div id="header-container"></div>
+
+    <main class="main main--contacto">
+        <section class="contact-hero">
+            <h1 class="contact-hero__title">Contáctanos</h1>
+            <p class="contact-hero__subtitle">Estamos aquí para responder tus preguntas</p>
+        </section>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="contact-info__title">Información de contacto</h2>
+                <ul class="contact-info__list">
+                    <li class="contact-info__item">
+                        <span class="contact-info__icon"><i class="fas fa-map-marker-alt"></i></span>
+                        <p class="contact-info__text">Arequipa, Perú</p>
+                    </li>
+                    <li class="contact-info__item">
+                        <span class="contact-info__icon"><i class="fas fa-phone"></i></span>
+                        <p class="contact-info__text">+51 123 456 789</p>
+                    </li>
+                    <li class="contact-info__item">
+                        <span class="contact-info__icon"><i class="fas fa-envelope"></i></span>
+                        <p class="contact-info__text">contacto@nivora.edu.pe</p>
+                    </li>
+                </ul>
+            </div>
+
+            <form class="form form--contact" action="#" method="post">
+                <h2 class="form__title">Formulario de Contacto</h2>
+                
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Información personal</legend>
+                    
+                    <div class="form__group">
+                        <label for="nombre" class="form__label">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="correo" class="form__label">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" required class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="telefono" class="form__label">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" required class="form__input">
+                    </div>
+                </fieldset>
+
+                <fieldset class="form__fieldset">
+                    <legend class="form__legend">Mensaje</legend>
+                    
+                    <div class="form__group">
+                        <label for="asunto" class="form__label">Asunto:</label>
+                        <input type="text" id="asunto" name="asunto" required class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="mensaje" class="form__label">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required class="form__textarea"></textarea>
+                    </div>
+                </fieldset>
+
+                    <div class="form__footer">
+                        <button type="submit" class="form__button button button--primary">Enviar mensaje</button>
+                    </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer renderizado dinamicamente -->
+    <div id="footer-container"></div>
+    <!-- Scripts -->
+    <script src="./js/components.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/scroll-effects.js"></script>
+    <script src="./js/formularios.js" type="module"></script>
+</body>
+</html>

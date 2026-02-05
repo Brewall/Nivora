@@ -1,0 +1,247 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nivora - Centro Educativo de excelencia. Educación integral para inicial, primaria y secundaria. Formamos personas con valores y visión de futuro.">
+    <meta name="keywords" content="colegio, educación, inicial, primaria, secundaria, Arequipa, Nivora">
+    
+    <!-- Preconnect para recursos externos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="./Img/image_logo_v2.png" type="image/png">
+    
+    <!-- CSS Modularizado -->
+    <link rel="stylesheet" href="css/color.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/tipografia.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/carousel.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/scroll-effects.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <link rel="stylesheet" href="css/utilidades.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome con integridad SRI para seguridad -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+          crossorigin="anonymous" 
+          referrerpolicy="no-referrer">
+
+    <title>Nivora - Educación Integral para cada etapa del aprendizaje</title>
+</head>
+<body>
+    <!-- Header renderizado dinámicamente -->
+    <div id="header-container"></div>
+
+    <div class="marquee-box">
+        <p class="marquee-text">
+            <i class="fas fa-bullhorn"></i> 
+            Matrículas abiertas para el año escolar 2026 
+            <i class="fas fa-star"></i> 
+            ¡Inscríbete ya y forma parte de la familia Nivora! 
+            <i class="fas fa-graduation-cap"></i>
+        </p>
+    </div>
+
+    <section class="carousel" role="region" aria-label="Carrusel de banners">
+        <div class="carousel__track">
+
+            <div class="carousel__slide" id="slide1">
+                <img class="carousel__image" src="./Img/img_salon_carrusel.jpg" alt="Niños aprendiendo en el aula de inicial" loading="eager">
+                <div class="carousel__content">
+                    <h2 class="carousel__title">Bienvenido a Nivora</h2>
+                    <p class="carousel__description">Educación de excelencia que transforma vidas. Descubre nuestra propuesta educativa integral.</p>
+                    <a href="#seccion-informacion" class="carousel__button button button--primary">
+                        <i class="fas fa-arrow-right"></i> Conocer más
+                    </a>
+                </div>
+            </div>
+            
+            <div class="carousel__slide" id="slide2">
+                <img class="carousel__image" src="./Img/img_lab_carrusel.jpg" alt="Estudiantes en la biblioteca" loading="eager">
+                <div class="carousel__content">
+                    <h2 class="carousel__title">Instalaciones Modernas</h2>
+                    <p class="carousel__description">Espacios diseñados para el aprendizaje del siglo XXI con tecnología de punta.</p>
+                    <a href="#servicios" class="carousel__button button button--primary">
+                        <i class="fas fa-graduation-cap"></i> Ver Características
+                    </a>
+                </div>
+            </div>
+            
+            <div class="carousel__slide" id="slide3">
+                <img class="carousel__image" src="./Img/img_patio_escolar_carrusel.jpg" alt="Estudiantes en actividades extracurriculares" loading="eager">
+                <div class="carousel__content">
+                    <h2 class="carousel__title">Comunidad Nivora</h2>
+                    <p class="carousel__description">Familias satisfechas que confían en nuestra metodología y resultados comprobados.</p>
+                    <a href="#testimonios" class="carousel__button button button--primary">
+                        <i class="fas fa-comments"></i> Ver Testimonios
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Flechas de navegación -->
+        <button class="carousel__nav carousel__nav--prev" aria-label="Slide anterior">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="carousel__nav carousel__nav--next" aria-label="Slide siguiente">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <div class="carousel__controls">
+            <button class="carousel__control" aria-label="Ir a slide 1" data-slide="1">•</button>
+            <button class="carousel__control" aria-label="Ir a slide 2" data-slide="2">•</button>
+            <button class="carousel__control" aria-label="Ir a slide 3" data-slide="3">•</button>
+        </div>
+        
+        <!-- Barra de progreso -->
+        <div class="carousel__progress"></div>
+    </section>
+
+    <main class="main">
+
+        <section id="seccion-informacion" class="info-section reveal" aria-labelledby="modelo-educativo">
+            <div class="content-block">
+                <h2 id="modelo-educativo" class="content-block__title">Formamos personas con valores y visión de futuro</h2>
+                <p class="content-block__subtitle">Descubre nuestro modelo educativo para cada etapa</p>
+                
+                <div class="education-model">
+                    <div class="education-stage reveal-left reveal-delay-1">
+                        <div class="stage-content">
+                            <h3 class="stage-content__title">Educación Inicial</h3>
+                            <p class="stage-content__description">Desarrollo integral a través del juego y la exploración para niños de 3 a 5 años.</p>
+                            <a href="inicial.html" class="button button--secondary">Conoce más</a>
+                        </div>
+                        <img src="./Img/img_inicial_clase.jpg" alt="Niños en educación inicial" class="stage-content__image" loading="lazy">
+                    </div>
+                    
+                    <div class="education-stage reveal-right reveal-delay-2">
+                        <div class="stage-content">
+                            <h3 class="stage-content__title">Educación Primaria</h3>
+                            <p class="stage-content__description">Formación de competencias básicas y desarrollo del pensamiento crítico de 1° a 6° grado.</p>
+                            <a href="primaria.html" class="button button--secondary">Conoce más</a>
+                        </div>
+                        <img src="./Img/img_primaria_clase.png" alt="Niños en educación primaria" class="stage-content__image" loading="lazy">
+                    </div>
+                    
+                    <div class="education-stage reveal-left reveal-delay-3">
+                        <div class="stage-content">
+                            <h3 class="stage-content__title">Educación Secundaria</h3>
+                            <p class="stage-content__description">Preparación para la vida universitaria y profesional de 1° a 5° año.</p>
+                            <a href="secundaria.html" class="button button--secondary">Conoce más</a>
+                        </div>
+                        <img src="./Img/img_secundaria_clase.jpg" alt="Jóvenes en educación secundaria" class="stage-content__image" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="services reveal" aria-labelledby="porque-elegirnos">
+            <div class="content-block content-block--highlight">
+                <h2 id="porque-elegirnos" class="content-block__title">¿Por qué elegirnos?</h2>
+                <p class="content-block__text">Ofrecemos una educación moderna, inclusiva y con visión global. ¡Inscríbete hoy!</p>
+                
+                <div class="features-grid">
+                    <div class="feature reveal-scale reveal-delay-1">
+                        <div class="feature__icon"><i class="fas fa-bullseye"></i></div>
+                        <h3 class="feature__title">Educación Personalizada</h3>
+                        <p class="feature__description">Atención individualizada según necesidades de cada estudiante con seguimiento psicopedagógico.</p>
+                    </div>
+                    
+                    <div class="feature reveal-scale reveal-delay-2">
+                        <div class="feature__icon"><i class="fas fa-school"></i></div>
+                        <h3 class="feature__title">Infraestructura Moderna</h3>
+                        <p class="feature__description">Ambientes diseñados para potenciar el aprendizaje con laboratorios, biblioteca y áreas deportivas.</p>
+                    </div>
+                    
+                    <div class="feature reveal-scale reveal-delay-3">
+                        <div class="feature__icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3 class="feature__title">Profesores Calificados</h3>
+                        <p class="feature__description">Docentes con amplia experiencia y constante capacitación en metodologías innovadoras.</p>
+                    </div>
+                    
+                    <div class="feature reveal-scale reveal-delay-4">
+                        <div class="feature__icon"><i class="fas fa-globe-americas"></i></div>
+                        <h3 class="feature__title">Visión Global</h3>
+                        <p class="feature__description">Programas de intercambio cultural y dominio del inglés como segunda lengua.</p>
+                    </div>
+                    
+                    <div class="feature reveal-scale reveal-delay-5">
+                        <div class="feature__icon"><i class="fas fa-heart"></i></div>
+                        <h3 class="feature__title">Formación en Valores</h3>
+                        <p class="feature__description">Programa de educación emocional y desarrollo del carácter basado en principios éticos.</p>
+                    </div>
+                    
+                    <div class="feature reveal-scale reveal-delay-6">
+                        <div class="feature__icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3 class="feature__title">Tecnología Educativa</h3>
+                        <p class="feature__description">Integración de herramientas digitales en el proceso de enseñanza-aprendizaje.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="testimonials reveal" aria-labelledby="testimonios-title">
+            <div class="content-block">
+                <h2 id="testimonios-title" class="content-block__title">Lo que dicen nuestras familias</h2>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">"El cambio en mi hijo desde que ingresó a Nivora ha sido increíble. Ahora ama ir al colegio y está más seguro de sí mismo."</p>
+                            <div class="testimonial__author">
+                                <img src="./Img/img_male_1.png" alt="Padre de familia" class="testimonial__photo" loading="lazy">
+                                <div>
+                                    <p class="testimonial__name">Carlos Mendoza</p>
+                                    <p class="testimonial__relation">Padre de 3er grado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">"La preparación académica que recibió mi hija en secundaria la hizo destacar en la universidad desde el primer día."</p>
+                            <div class="testimonial__author">
+                                <img src="./Img/img_female_3.png" alt="Madre de familia" class="testimonial__photo" loading="lazy">
+                                <div>
+                                    <p class="testimonial__name">María Fernández</p>
+                                    <p class="testimonial__relation">Madre de exalumna</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="floating-video">
+            <video controls loop autoplay muted playsinline>
+                <source src="video/video_colegio.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+        </div>
+
+    </main>
+
+    <!-- Footer renderizado dinámicamente -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="./js/components.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/Carrusel.js"></script>
+    <script src="./js/video.js"></script>
+    <script src="./js/scroll-effects.js"></script>
+</body>
+</html>

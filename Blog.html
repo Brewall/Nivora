@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog Educativo Nivora - Consejos, recursos y artículos sobre educación inicial, primaria y secundaria. Guías para padres y estudiantes.">
+    <meta name="keywords" content="blog educativo, consejos educación, recursos escolares, tips para padres">
+    
+    <!-- Preconnect para recursos externos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="./Img/image_logo_v2.png" type="image/png">
+    
+    <!-- CSS Modularizado -->
+    <link rel="stylesheet" href="css/color.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/tipografia.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/scroll-effects.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <link rel="stylesheet" href="css/utilidades.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome con integridad SRI para seguridad -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+          crossorigin="anonymous" 
+          referrerpolicy="no-referrer">
+
+    <title>Blog Educativo - Nivora</title>
+</head>
+<body>
+
+    <!-- Header renderizado dinamicamente -->
+    <div id="header-container"></div>
+
+    <main class="main main--blog">
+    <section class="blog-hero">
+        <h1 class="blog-hero__title">Blog Educativo</h1>
+        <p class="blog-hero__subtitle">Consejos y recursos para el aprendizaje</p>
+    </section>
+
+    <div class="blog-container">
+        <section class="blog-posts">
+        <article class="blog-post">
+            <div class="blog-post__content">
+            <h3 class="blog-post__title">¿Cómo ayudar a los niños a estudiar desde casa?</h3>
+            <p class="blog-post__excerpt">Te damos consejos prácticos para acompañar a tus hijos en su aprendizaje desde el hogar.</p>
+            <a href="#" class="blog-post__link button button--primary" data-modal="blog-modal">Leer más...</a>
+            </div>
+            <div class="blog-post__meta">
+            <span class="blog-post__author">Por María López</span>
+            <span class="blog-post__date">15 Mayo, 2025</span>
+            <span class="blog-post__category">Educación en casa</span>
+            </div>
+            <div class="blog-post__tags">
+            <span class="blog-post__tag">#Aprendizaje</span>
+            <span class="blog-post__tag">#Niños</span>
+            </div>
+        </article>
+
+        <article class="blog-post">
+            <div class="blog-post__content">
+            <h3 class="blog-post__title">Importancia del inglés en la educación básica</h3>
+            <p class="blog-post__excerpt">Conoce por qué el idioma inglés es clave desde las primeras etapas educativas.</p>
+            <a href="#" class="blog-post__link button button--primary">Leer más...</a>
+            </div>
+            <div class="blog-post__meta">
+            <span class="blog-post__author">Por Juan Pérez</span>
+            <span class="blog-post__date">10 Mayo, 2025</span>
+            <span class="blog-post__category">Idiomas</span>
+            </div>
+            <div class="blog-post__tags">
+            <span class="blog-post__tag">#Inglés</span>
+            <span class="blog-post__tag">#Educación</span>
+            </div>
+        </article>
+
+        </section>
+
+        <aside class="blog-sidebar">
+        <div class="blog-sidebar__section">
+            <h4 class="blog-sidebar__title">Buscar</h4>
+            <form class="blog-search">
+            <input type="text" class="blog-search__input" placeholder="Buscar...">
+            <button class="blog-search__button"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+
+        <div class="blog-sidebar__section">
+            <h4 class="blog-sidebar__title">Categorías</h4>
+            <ul class="blog-sidebar__list">
+                <li class="blog-sidebar__item">
+                    <a href="#" class="blog-sidebar__link" data-category="educación en casa">Educación en casa</a>
+                </li>
+                <li class="blog-sidebar__item">
+                    <a href="#" class="blog-sidebar__link" data-category="idiomas">Idiomas</a>
+                </li>
+                <li class="blog-sidebar__item">
+                    <a href="#" class="blog-sidebar__link" data-category="tecnología educativa">Tecnología educativa</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="blog-sidebar__section">
+            <h4 class="blog-sidebar__title">Entradas recientes</h4>
+            <ul class="blog-sidebar__list blog-sidebar__list--recent">
+                <li class="blog-sidebar__item">
+                    <a href="#" class="blog-sidebar__link"></a>
+                </li>
+                <li class="blog-sidebar__item">
+                    <a href="#" class="blog-sidebar__link"></a>
+                </li>
+            </ul>
+        </div>
+        </aside>
+    </div>
+    </main>
+
+    <!-- Footer renderizado dinamicamente -->
+    <div id="footer-container"></div>
+    <!-- Scripts -->
+    <script src="./js/components.js"></script>
+    <script type="module" src="./js/modals.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/scroll-effects.js"></script>
+    <script src="./js/blog.js"></script>
+</body>
+</html>

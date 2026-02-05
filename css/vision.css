@@ -1,0 +1,291 @@
+/* Visión */
+
+/* Animaciones */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Hero Section */
+.hero--vision {
+    background: linear-gradient(135deg, #ec4899, #f43f5e, #f97316, #f59e0b);
+    background-size: 300% 300%;
+    animation: gradientShift 8s ease infinite;
+    position: relative;
+}
+
+.hero--vision .hero__content {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Vision Statement */
+.vision-statement {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem;
+    background: linear-gradient(135deg, rgba(107, 84, 240, 0.05), rgba(184, 229, 64, 0.05));
+    border-radius: 12px;
+    border-left: 6px solid #6b54f0;
+    margin-top: 3rem;
+    transition: all 0.4s ease;
+}
+
+.vision-statement:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 60px rgba(107, 84, 240, 0.2);
+    border-left-color: #b8e540;
+}
+
+.vision-statement__icon {
+    font-size: 4rem;
+    color: #6b54f0;
+    min-width: 80px;
+    transition: all 0.3s ease;
+}
+
+.vision-statement:hover .vision-statement__icon {
+    animation: pulse 1.5s ease-in-out infinite;
+    color: #b8e540;
+}
+
+.vision-statement__text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-primary);
+}
+
+/* Objectives Grid */
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.objective-card {
+    background: var(--bg-primary);
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+.objective-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #6b54f0, #b8e540, #f59e0b, #ec4899);
+    background-size: 300% 100%;
+    animation: gradientShift 3s ease infinite;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.objective-card:hover::before {
+    transform: scaleX(1);
+}
+
+.objective-card:nth-child(1) { border-top: 4px solid #6b54f0; }
+.objective-card:nth-child(2) { border-top: 4px solid #b8e540; }
+.objective-card:nth-child(3) { border-top: 4px solid #f59e0b; }
+.objective-card:nth-child(4) { border-top: 4px solid #ec4899; }
+
+.objective-card:hover {
+    transform: translateY(-10px) perspective(1000px) rotateY(5deg);
+    box-shadow: 0 20px 60px rgba(107, 84, 240, 0.25);
+}
+
+.objective-card__number {
+    font-size: 4rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #6b54f0, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.objective-card:nth-child(2) .objective-card__number {
+    background: linear-gradient(135deg, #b8e540, #84cc16);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.objective-card:nth-child(3) .objective-card__number {
+    background: linear-gradient(135deg, #f59e0b, #f97316);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.objective-card:nth-child(4) .objective-card__number {
+    background: linear-gradient(135deg, #ec4899, #f43f5e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.objective-card:hover .objective-card__number {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Future Projections */
+.future-projections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.future-projections__image {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.future-projections__image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    z-index: 1;
+    transition: left 0.6s ease;
+}
+
+.future-projections__image:hover::before {
+    left: 100%;
+}
+
+.future-projections__image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 50px rgba(107, 84, 240, 0.3);
+}
+
+.future-projections__img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.future-projections__list {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 0 0;
+}
+
+.future-projections__item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.future-projections__item:nth-child(1) { border-left-color: #6b54f0; }
+.future-projections__item:nth-child(2) { border-left-color: #b8e540; }
+.future-projections__item:nth-child(3) { border-left-color: #f59e0b; }
+.future-projections__item:nth-child(4) { border-left-color: #ec4899; }
+
+.future-projections__item:hover {
+    transform: translateX(10px);
+    background: linear-gradient(135deg, rgba(107, 84, 240, 0.05), var(--bg-secondary));
+}
+
+.future-projections__icon {
+    color: #b8e540;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.future-projections__item:hover .future-projections__icon {
+    transform: scale(1.2) rotate(360deg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .objectives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .future-projections {
+        grid-template-columns: 1fr;
+    }
+
+    .vision-statement {
+        flex-direction: column;
+        text-align: center;
+    }
+}
